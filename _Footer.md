@@ -1,0 +1,1 @@
+&copy; Copyright 2004-2019 Daniel Krajzewicz, all rights reserved
