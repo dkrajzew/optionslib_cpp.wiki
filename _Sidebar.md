@@ -2,6 +2,6 @@
 * [Building](Building)
 * [Usage](Usage) (incomplete)
 * [Meta](Meta)
-* [License](https://github.com/DLR-VF/UrMoAC/blob/master/LICENSE) (GPL v3.0)
+* [License](https://github.com/DLR-VF/UrMoAC/blob/master/LICENSE) (EPL v2.0)
 * [Disclaimer](Disclaimer)
 * [Todo](Todo)
