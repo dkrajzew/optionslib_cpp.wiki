@@ -12,7 +12,7 @@ Then use the following to build the library and the example / test binaries:
 set PATH=%PATH%;C:\MehrProgramme\Borland\BCC55\Bin
 make -fMakefile.bc
 ```
-The library will be located in !!!. The executables in !!!
+The library will be located in the folder <ROOT>\utils\options as "options.lib". The executables in <ROOT> as "example.exe" and "tester.exe".
 
 ## GNU make
 tbd.
