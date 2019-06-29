@@ -4,6 +4,7 @@ A cpp-library for parsing command line options, supporting type-checking and con
 * [About](About)
 * [Building](Building)
 * [Usage](Usage) (incomplete)
+* [Included Applications](Applications)
 * [Meta](Meta)
 * [License](https://github.com/dkrajzew/optionslib_cpp/blob/master/LICENSE) (EPL v2.0)
 * [Disclaimer](Disclaimer)
