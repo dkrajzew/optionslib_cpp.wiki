@@ -1,3 +1,6 @@
+# Interface
+The major interface to the options is the class "OptionCont".
+
 
 
 
