@@ -7,7 +7,7 @@ If you find something not explained properly or if you have found a bug, please 
 There are no formal guidelines for extending the library. Just drop me a mail if You want to have Your changes being included.
 
 # Credits
-The library was written as an - open - open source replacement for SUMO's options parsing system.
+The library was written as an - open - replacement for SUMO's options parsing system.
 
 Author:
 * [Daniel Krajzewicz](http://github.com/dkrajzew) (design, implementation)
