@@ -40,6 +40,8 @@ main(int argc, char *argv[]) {
 ```
 So what is doe is to set up the options, first using the "getOptions" method. If it does not work for any reason, the application throws an exception which is catched at a later step. If the options could been parsed, the application first checks whether the --help option was set. In this case, the application prints the help screen and quits - even if other options were given. Otherwise, the application print the "Hello World" string, which may look different, if the greet string or the name string were changed using the according option. Whether it's printed only once (the default) or several times is determined by asking of the value of the --repeat option - only if it was set, otherwise the default is used. Of course, one could already assign a 1 to the option, so it would be always set, like the case for name and greet. But this is an example only.
 
+You may note that due to the type-sensitivity, we can directly ask for bools, strings and ints. The library supports additionally floats.
+
 So, let's take a look how the options are defined and parsed within the "getOptions" method:
 ```
 bool
@@ -60,8 +62,11 @@ getOptions(int argc, char *argv[]) {
 }
 ```
 
+You may notice that the options container is a static object. Nope, I do not like static objects either, but that's the most convenient way. First, a header and a tail for the help screen is set. Then, we add the options. In the example above, each option has a name, "name" in the first case, and an abbreviation "n". The abbreviation is optional. Then, a type-aware child of the abstract class option is built and added. The constructor may get a value of the according type, which will be available as default value. You may notice that we did not give a default value for the "repeat" option. That's why we have to test in the main method whether it is set or not.
 
-* todo: explain the application
+At the end, we call the static method "parseAndLoad". Actually, this is just parsing the given command line options - no file is loaded.
+
+Yes, well, that's all. It's that ease to use the libarary.
 
 # tester
 
