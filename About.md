@@ -2,5 +2,32 @@ optionslib_cpp (Options Library for C++) is a c++-library for parsing command li
 
 It supports:
 * type checking (if an option should get an integer as value, only ints are accepted, e.g.)
-* Named sections
+* named sections
 * configurations
+
+In the following, the features are described more detailed.
+
+# Type Checking
+Each option has a certain type what means that it can only store values of a given type. The following types are currently supported:
+* bool
+* integer
+* double
+* string
+* filename
+If the users enters a value for an option that cannot be parsed to the option's type, a runtime_error is thrown.
+
+# Named Sections
+If an applications has a lot of options, it may make sense to group them by topic, e.g.:
+```
+ Input options:
+  -i, --input <FILE>       The file to read
+  -f, --folder <FOLDER>    The folder to read
+  -r, --recursive          Whether the folder shall be scanned recursive
+ Output options:
+  -o, --output <FILE>      The name of the file to write to
+```
+
+This can be done using "named sections". A new section is starting by calling the OptionsCont method "beginSection(<NAME>)".
+
+# Configurations
+The library can as well read configurations (option values) from a file. The contents of the file are stored into the options as would be done for values given on the command line.
