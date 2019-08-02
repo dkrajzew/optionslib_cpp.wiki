@@ -38,9 +38,9 @@ main(int argc, char *argv[]) {
     return ret;
 }
 ```
-So what is doe is to set up the options, first using the "getOptions" method. If it does not work for any reason, the application throws an exception which is catched at a later step. If the options could been parsed, the application first checks whether the --help option was set. In this case, the application prints the help screen and quits - even if other options were given. Otherwise, the application print the "Hello World" string, which may look different, if the greet string or the name string were changed using the according option. Whether it's printed only once (the default) or several times is determined by asking of the value of the --repeat option - only if it was set, otherwise the default is used. Of course, one could already assign a 1 to the option, so it would be always set, like the case for name and greet. But this is an example only.
+So what is done is to set up the options, first using the "getOptions" method. If it does not work for any reason, the application throws an exception which is catched at a later step. If the options could have been parsed, the application first checks whether the --help option was set. In this case, the application prints the help screen and quits - even if other options were given. Otherwise, the application prints the "Hello World" string, which may look different, if the greet string or the name string were changed using the according option. Whether it's printed only once (the default) or several times is determined by asking of the value of the --repeat option - only if it was set, otherwise the default is used. Of course, one could already assign a 1 to the option, so it would be always set, like the case for name and greet. But this is an example only.
 
-You may note that due to the type-sensitivity, we can directly ask for bools, strings and ints. The library supports additionally floats.
+You may note that due to the type-sensitivity, we can directly ask for bools, strings and ints. Additionally, the library supports floats.
 
 So, let's take a look how the options are defined and parsed within the "getOptions" method:
 ```
@@ -66,7 +66,7 @@ You may notice that the options container is a static object. Nope, I do not lik
 
 At the end, we call the static method "parseAndLoad". Actually, this is just parsing the given command line options - no file is loaded.
 
-Yes, well, that's all. It's that ease to use the libarary.
+Yes, well, that's all. It's that ease to use the library.
 
 # tester
 The tester application is just for internal testing purposes. It reads a definitions file called "options.txt" which includes definitions of options and other things to set up the options container. Then the application performs the things defined by the [http://texttest.sourceforge.net/](TextTest) test system.
