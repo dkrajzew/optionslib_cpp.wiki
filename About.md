@@ -13,7 +13,7 @@ Each option has a certain type what means that it can only store values of a giv
 * integer
 * double
 * string
-* filename
+
 If the users enters a value for an option that cannot be parsed to the option's type, a runtime_error is thrown.
 
 # Named Sections
