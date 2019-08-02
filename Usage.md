@@ -21,7 +21,7 @@ The option is a new built instance of one of:
 
 The OptionsCont will delete the instance on own deletion.
 
-Each of these type-aware option can get a value which will be used as default.
+Each of these type-aware options can get a value which will be used as default.
 
 If you like to have more names for an option, e.g. --input-file, --input, and -f, you may additionally use the OptionsCont method "addSynonyme":
 ```
