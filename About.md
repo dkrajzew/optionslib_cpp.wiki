@@ -27,7 +27,7 @@ If an applications has a lot of options, it may make sense to group them by topi
   -o, --output <FILE>      The name of the file to write to
 ```
 
-This can be done using "named sections". A new section is starting by calling the OptionsCont method "beginSection(<NAME>)".
+This can be done using "named sections". A new section is starting by calling the OptionsCont method "beginSection(&lt;NAME&gt;)".
 
 # Configurations
 The library can as well read configurations (option values) from a file. The contents of the file are stored into the options as would be done for values given on the command line.
