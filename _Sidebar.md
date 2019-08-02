@@ -1,6 +1,6 @@
 * [About](About)
 * [Building](Building)
-* [Usage](Usage) (incomplete)
+* [Usage](Usage)
 * [Included Applications](Applications)
 * [Meta](Meta)
 * [License](https://github.com/dkrajzew/optionslib_cpp/blob/master/LICENSE) (EPL v2.0)
