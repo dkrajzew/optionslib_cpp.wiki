@@ -69,5 +69,7 @@ At the end, we call the static method "parseAndLoad". Actually, this is just par
 Yes, well, that's all. It's that ease to use the libarary.
 
 # tester
+The tester application is just for internal testing purposes. It reads a definitions file called "options.txt" which includes definitions of options and other things to set up the options container. Then the application performs the things defined by the [http://texttest.sourceforge.net/](TextTest) test system.
+
 
 
