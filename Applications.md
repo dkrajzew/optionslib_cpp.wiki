@@ -1,6 +1,7 @@
 # example
 A very basic example for using the options. It's basically a "Hello World"-application that allows you to give a name and a greet on the command line. The default for the name is "World" by default, but may be defined using the option --name <NAME>, or -n <NAME> for short. The default for the greet is "Hello" by default, but may be defined using the option --greet <GREET>, or -g <GREET> for short. Additionally, you may optionally change the number of times "<GREET> <NAME>!" is printed using the option --repeat (or -r for short).
 
+Here's the application's main function:
 ```
 int
 main(int argc, char *argv[]) {
@@ -14,12 +15,7 @@ main(int argc, char *argv[]) {
         // check for additional (meta) options
         if(myOptions.getBool("help")) {
             // print the help screen
-            printAppVersion();
-            printCopyrightAndContact();
             myOptions.printHelp(std::cout);
-        } else if(myOptions.getBool("version")) {
-            // print version
-            printAppVersion();
         } else {
             // do something
             std::string name = myOptions.getString("name");
@@ -42,7 +38,27 @@ main(int argc, char *argv[]) {
     return ret;
 }
 ```
+So what is doe is to set up the options, first using the "getOptions" method. If it does not work for any reason, the application throws an exception which is catched at a later step. If the options could been parsed, the application first checks whether the --help option was set. In this case, the application prints the help screen and quits - even if other options were given. Otherwise, the application print the "Hello World" string, which may look different, if the greet string or the name string were changed using the according option. Whether it's printed only once (the default) or several times is determined by asking of the value of the --repeat option - only if it was set, otherwise the default is used. Of course, one could already assign a 1 to the option, so it would be always set, like the case for name and greet. But this is an example only.
 
+So, let's take a look how the options are defined and parsed within the "getOptions" method:
+```
+bool
+getOptions(int argc, char *argv[]) {
+    myOptions.setHelpHeadAndTail("Usage: options_example [option]+\n\nOptions:\n","");
+    // function
+    myOptions.add("name", 'n', new Option_String("World"));
+    myOptions.setDescription("name", "Defines how to call the user.");
+    myOptions.add("greet", 'g', new Option_String("Hello"));
+    myOptions.setDescription("greet", "Defines how to greet.");
+    myOptions.add("repeat", 'r', new Option_Integer());
+    myOptions.setDescription("repeat", "Sets an optional number of repetitions.");
+    //
+    myOptions.add("help", '?', new Option_Bool(false));
+    myOptions.setDescription("help", "Prints this help screen.");
+    // parse
+    return OptionsIO::parseAndLoad(myOptions, argc, argv, "");
+}
+```
 
 
 * todo: explain the application
