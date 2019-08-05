@@ -14,6 +14,9 @@ make
 
 This should build the static version of the library named liboptions.a and located in ./utils/options as well as the example applications.
 
+## CMake
+Open the root folder and let CMake configure the project.
+
 ## Borland c++ compiler
 Let's assume, you have installed your Borland c++-Tools into the folder C:\Borland\BCC55. First, set the path in <ROOT>\Makefile.bc properly, somewhere at "Paths of extra headers and libraries:" (my installation is in C:\MehrProgramme\Borland\BCC55).
 
