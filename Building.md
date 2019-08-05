@@ -1,4 +1,4 @@
-# Building GOL_cpp
+# Building optionslib_cpp
 Different ways to build the library are supported, please find them below.
 
 ## MSVC (2013)
