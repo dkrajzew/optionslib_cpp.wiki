@@ -1,5 +1,5 @@
 # Options Library for C++ (optionslib_cpp)
-A cpp-library for parsing command line options, supporting type-checking and configurations.
+A cpp library for parsing command line options, supporting type-checking and configurations.
 ## Contents
 * [About](About)
 * [Building](Building)
