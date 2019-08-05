@@ -14,6 +14,14 @@ make -fMakefile.bc
 ```
 The library will be located in the folder <ROOT>\utils\options as "options.lib". The executables in <ROOT> as "example.exe" and "tester.exe".
 
-## GNU make
-tbd.
+## GNU autoconf/automake
+In the libraries' root folder do the following:
+```
+make -f Makefile.cvs
+./configure
+make
+```
+
+This should build the static version of the library named liboptions.a and located in ./utils/options as well as the example applications.
+
 
