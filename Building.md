@@ -4,6 +4,16 @@ Different ways to build the library are supported, please find them below.
 ## MSVC (2013)
 You may find a MSVC2013 project file in the folder msvc/msvc2013/options.sln. Open it in your MSVC2013 and build the solution.
 
+## GNU autoconf/automake
+In the libraries' root folder do the following:
+```
+make -f Makefile.cvs
+./configure
+make
+```
+
+This should build the static version of the library named liboptions.a and located in ./utils/options as well as the example applications.
+
 ## Borland c++ compiler
 Let's assume, you have installed your Borland c++-Tools into the folder C:\Borland\BCC55. First, set the path in <ROOT>\Makefile.bc properly, somewhere at "Paths of extra headers and libraries:" (my installation is in C:\MehrProgramme\Borland\BCC55).
 
@@ -14,14 +24,5 @@ make -fMakefile.bc
 ```
 The library will be located in the folder <ROOT>\utils\options as "options.lib". The executables in <ROOT> as "example.exe" and "tester.exe".
 
-## GNU autoconf/automake
-In the libraries' root folder do the following:
-```
-make -f Makefile.cvs
-./configure
-make
-```
-
-This should build the static version of the library named liboptions.a and located in ./utils/options as well as the example applications.
 
 
