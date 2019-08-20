@@ -43,7 +43,7 @@ Yoiu can additionally ask whether an option exists (albeit you should know this)
 When asking for an option, I recommend to use the full name, so to ask for "help" and not for "?". "?" may be obvious, but simple characters have two disadvantages: a) you may get lost when having too many of them; b) when incrementally adding new options during development, it is often necessary to decide which one to abbreviate and which not. So the abbreviations change more often than the full names, requiring to adapt the code more often.
 
 # Help and Sectioning
-Usually, the help screen contains a short description about each option's purpose. Add such a description to a previously added option using the method "void setDescription(const std::string &name, const std::string &desc)". 
+Usually, the help screen contains a short description about each option's purpose. Add such a description to a previously added option using the method ```void setDescription(const std::string &name, const std::string &desc)```. 
 
 If you have many options, it may make sense to group them thematically. Use the "void beginSection(const std::string &name)" method to start a new section.
 
