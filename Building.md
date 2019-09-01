@@ -1,6 +1,8 @@
 # Building optionslib_cpp
 Different ways to build the library are supported, please find them below.
 
+Please notice that only the MSVC build supports XML configuration parsing. To enable it, You have to set the define USE_XERCES_XML and You have to include paths to XERCES includes and libraries.
+
 ## MSVC (2013)
 You may find a MSVC2013 project file in the folder msvc/msvc2013/options.sln. Open it in your MSVC2013 and build the solution.
 
