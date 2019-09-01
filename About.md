@@ -31,3 +31,15 @@ This can be done using "named sections". A new section is starting by calling th
 
 # Configurations
 The library can as well read configurations (option values) from a file. The contents of the file are stored into the options as would be done for values given on the command line.
+
+Currently, XML configuration files are supported. The options are passed as characters within tags that are named as the options are. For the example above, a configuration file may look like this:
+```
+<config>
+  <input><FILENAME_VALUE></input>
+  <folder><FOLDER_VALUE></folder>
+  <recursive><RECURSIVE_VALUE></recursive>
+  <output><OUTPUT_VALUE></output>
+<config>
+```
+As only those tags are parsed that have the name of a known option, the name of the root element is arbitrary - as long as it's not the name of a option.
+
