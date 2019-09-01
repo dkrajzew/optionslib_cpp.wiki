@@ -29,6 +29,9 @@ If you like to have more names for an option, e.g. --input-file, --input, and -f
  myOptions.addSynonyme("input-file", "input");
 ```
 
+# Parsing Options and Reading Configurations
+The major interface for parsing options given on the command line and/or reading a configuration file is the method ```void OptionsIO::parseAndLoad(myOptions, argc, argv, configOptionName)```. Here ```configOptionName``` is the name of the option to read the name of the configuration file from. If no name is supported, no configuration is read. This is as well the case if the named option is not set.
+
 # Retrieving Options
 You directly ask for an option's value in a type-aware name:
 ```
