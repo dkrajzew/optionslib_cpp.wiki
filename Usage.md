@@ -1,7 +1,7 @@
 # Interface
 The major interface to the options is the class "OptionCont".
 
-I usually use a static instance of the class, and a method that fills it with options and calls the parsing method to fill them with the values given on the command line.
+I usually use a static instance of the class and a method that fills it with options and that calls the parsing method to set the values given on the command line.
 
 # Adding Options
 An option is added to the OptionsCont using the "add" method:
@@ -21,7 +21,7 @@ The option is a new built instance of one of:
 
 The OptionsCont will delete the instance on own deletion.
 
-Each of these type-aware options can get a value which will be used as default.
+Each of these type-aware option classes can get a value which will be used as default.
 
 If you like to have more names for an option, e.g. --input-file, --input, and -f, you may additionally use the OptionsCont method "addSynonyme":
 ```
