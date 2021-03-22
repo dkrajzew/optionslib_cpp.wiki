@@ -1,1 +1,1 @@
-&copy; Copyright 2004-2019 Daniel Krajzewicz, all rights reserved
+&copy; Copyright 2004-2021 Daniel Krajzewicz, all rights reserved
