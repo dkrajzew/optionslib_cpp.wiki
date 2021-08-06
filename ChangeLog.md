@@ -1,4 +1,10 @@
-## master
+## version 1.2
+
+### New features
+* writing templates
+* writing configurations
+
+### Debugging / Refactoring
 * correcting misspelled "synonyms"
 * improved error reporting
 * API extensions
@@ -10,6 +16,5 @@
   * OptionsCont: added ```const std::string &getHelpHead() const``` for retrieving the head of the help output
   * OptionsCont: added ```const std::string &getHelpTail() const``` for retrieving the tail of the help output
 
-
-## 1.0
+## version 1.0
 * base
