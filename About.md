@@ -41,5 +41,5 @@ Currently, XML configuration files are supported. The options are passed as char
   <output><OUTPUT_VALUE></output>
 <config>
 ```
-As only those tags are parsed that have the name of a known option, the name of the root element is arbitrary - as long as it's not the name of a option.
+As only those tags are parsed that have the name of a known option, the name of the root element is arbitrary - as long as it's not the name of an option.
 
