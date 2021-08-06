@@ -41,7 +41,7 @@ You directly ask for an option's value in a type-aware name:
  std::string strValue = myOptions.getString("my-string-option");
 ```
 
-Yoiu can additionally ask whether an option exists (albeit you should know this) using ```bool contains(const std::string &name) const``` and whether an option is set (a value has been given) using ```bool isSet(const std::string &name) const```.
+You can additionally ask whether an option exists (albeit you should know this) using ```bool contains(const std::string &name) const``` and whether an option is set (a value has been given) using ```bool isSet(const std::string &name) const```.
 
 When asking for an option, I recommend to use the full name, so to ask for "help" and not for "?". "?" may be obvious, but simple characters have two disadvantages: a) you may get lost when having too many of them; b) when incrementally adding new options during development, it is often necessary to decide which one to abbreviate and which not. So the abbreviations change more often than the full names, requiring to adapt the code more often.
 
@@ -52,5 +52,5 @@ If you have many options, it may make sense to group them thematically. Use the 
 
 In addition, you may add a head and a tail to your help screen that preceed, follow the list of options, respectively. This is done using ```void setHelpHeadAndTail(const std::string &head, const std::string &tail)```.
 
-To print the help screen use ```void printHelp(std::ostream &os, size_t optionIndent=3, size_t divider=4, size_t sectionIndent=1) const```.
+To print the help screen use the static method ```void printHelp(std::ostream &os, size_t optionIndent=3, size_t divider=4, size_t sectionIndent=1) const``` from the OptionsIO class.
 
