@@ -14,7 +14,7 @@ Each option has a certain type what means that it can only store values of a giv
 * double
 * string
 
-If the users enters a value for an option that cannot be parsed to the option's type, a runtime_error is thrown.
+If the user enters a value for an option that cannot be parsed to the option's type, a runtime_error is thrown.
 
 # Named Sections
 If an applications has a lot of options, it may make sense to group them by topic, e.g.:
@@ -35,8 +35,8 @@ The library can as well read configurations (option values) from a file. The con
 Currently, XML configuration files are supported. The options are passed as characters within tags that are named as the options are. For the example above, a configuration file may look like this:
 ```
 <config>
-  <input><FILENAME_VALUE></input>
-  <folder><FOLDER_VALUE></folder>
+  <input>_<FILENAME_VALUE>_</input>
+  <folder>_<FOLDER_VALUE>_</folder>
   <recursive><RECURSIVE_VALUE></recursive>
   <output><OUTPUT_VALUE></output>
 <config>
