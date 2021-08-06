@@ -52,5 +52,5 @@ If you have many options, it may make sense to group them thematically. Use the 
 
 In addition, you may add a head and a tail to your help screen that preceed, follow the list of options, respectively. This is done using ```void setHelpHeadAndTail(const std::string &head, const std::string &tail)```.
 
-To print the help screen use the static method ```void printHelp(std::ostream &os, size_t optionIndent=3, size_t divider=4, size_t sectionIndent=1) const``` from the OptionsIO class.
+To print the help screen use the static method ```void printHelp(std::ostream &os, const OptionsCont &options, size_t optionIndent=3, size_t divider=4, size_t sectionIndent=1) const``` from the OptionsIO class.
 
