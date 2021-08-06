@@ -17,7 +17,7 @@ Each option has a certain type what means that it can only store values of a giv
 If the user enters a value for an option that cannot be parsed to the option's type, a runtime_error is thrown.
 
 # Named Sections
-If an applications has a lot of options, it may make sense to group them by topic, e.g.:
+If an application has a lot of options, it may make sense to group them by topic, e.g.:
 ```
  Input options:
   -i, --input <FILE>       The file to read
