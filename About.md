@@ -35,8 +35,8 @@ The library can as well read configurations (option values) from a file. The con
 Currently, XML configuration files are supported. The options are passed as characters within tags that are named as the options are. For the example above, a configuration file may look like this:
 ```
 <config>
-  <input>_<FILENAME_VALUE>_</input>
-  <folder>_<FOLDER_VALUE>_</folder>
+  <input><FILENAME_VALUE></input>
+  <folder><FOLDER_VALUE></folder>
   <recursive><RECURSIVE_VALUE></recursive>
   <output><OUTPUT_VALUE></output>
 <config>
