@@ -5,10 +5,10 @@
   * OptionsCont: added ```std::string OptionsCont::getValueAsString(const std::string &name) const``` for retrieving the string representation of a named option's value
   * OptionsCont: added ```std::string OptionsCont::getTypeName(const std::string &name) const``` for retrieving a named option's data type name
   * OptionsCont: added ```bool OptionsCont::isDefault(const std::string &name) const``` for retrieving whether the value of an option is its default value
-  * OptionsCont: added ```const std::string &getSection(const std::string &optionName)``` for retrieving the help section of an option
-  * OptionsCont: added ```const std::string &getDescription(const std::string &optionName)``` for retrieving an option's help description
-  * OptionsCont: added ```const std::string &getHelpHead()``` for retrieving the head of the help output
-  * OptionsCont: added ```const std::string &getHelpTail()``` for retrieving the tail of the help output
+  * OptionsCont: added ```const std::string &getSection(const std::string &optionName) const``` for retrieving the help section of an option
+  * OptionsCont: added ```const std::string &getDescription(const std::string &optionName) const``` for retrieving an option's help description
+  * OptionsCont: added ```const std::string &getHelpHead() const``` for retrieving the head of the help output
+  * OptionsCont: added ```const std::string &getHelpTail() const``` for retrieving the tail of the help output
 
 
 ## 1.0
