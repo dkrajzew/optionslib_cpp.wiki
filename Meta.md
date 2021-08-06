@@ -1,6 +1,4 @@
 # Support
-Please note that I cannot offer any support unless you'll pay for it. In the latter case, you may contact me.
-
 If you find something not explained properly or if you have found a bug, please let me know. I am as well open to evaluate new possibilities for applying this library, so don't hesitate to contact me in such cases.
 
 # Contributing
