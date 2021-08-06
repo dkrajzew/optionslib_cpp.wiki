@@ -23,10 +23,10 @@ The OptionsCont will delete the instance on own deletion.
 
 Each of these type-aware option classes can get a value which will be used as default.
 
-If you like to have more names for an option, e.g. --input-file, --input, and -f, you may additionally use the OptionsCont method "addSynonyme":
+If you like to have more names for an option, e.g. --input-file, --input, and -f, you may additionally use the OptionsCont method "addSynonym":
 ```
  myOptions.add("input-file", 'f', new Option_String());
- myOptions.addSynonyme("input-file", "input");
+ myOptions.addSynonym("input-file", "input");
 ```
 
 # Parsing Options and Reading Configurations
