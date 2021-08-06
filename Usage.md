@@ -54,3 +54,6 @@ In addition, you may add a head and a tail to your help screen that precede and 
 
 To print the help screen use the static method ```void printHelp(std::ostream &os, const OptionsCont &options, size_t optionIndent=3, size_t divider=4, size_t sectionIndent=1) const``` from the OptionsIO class.
 
+# Further information
+* [doxygen class documentation](https://www.krajzewicz.de/docs/optionslib_cpp)
+
