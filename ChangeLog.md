@@ -1,3 +1,13 @@
+## master
+### New features
+* [issue #6](https://github.com/dkrajzew/optionslib_java/issues/6) added CSV-configurations support
+* 
+
+### Debugging / Refactoring
+* extracted XML reading and writing methods from OptionsIO to OptionsTypedFileIO.h (interface) and its implementations
+
+
+
 ## version 1.2 (06.08.2021)
 
 ### New features
